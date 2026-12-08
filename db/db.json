@@ -1,0 +1,137 @@
+{
+  "posts": [
+    {
+      "id": 1,
+      "user": {
+        "id": 101,
+        "username": "aesthetic_wonder",
+        "profile_pic": "src/assets/profile1.jpg"
+      },
+      "image": "src/assets/sunset_image.jpg",
+      "caption": "Beautiful sunset 🌅 #Nature",
+      "likes": 120,
+      "comments": [
+        {
+          "user": "amazing...",
+          "comment": "Wow! Amazing shot! 📸"
+        },
+        {
+          "user": "mark_92",
+          "comment": "Where is this place?"
+        }
+      ],
+      "timestamp": "2025-02-11T14:30:00Z"
+    },
+    {
+      "id": 2,
+      "user": {
+        "id": 102,
+        "username": "travel_diary",
+        "profile_pic": "src/assets/profile2.jpg"
+      },
+      "image": "src/assets/mountain_image.jpg",
+      "caption": "Adventure begins where the comfort zone ends! 🏔️ #Travel",
+      "likes": 245,
+      "comments": [
+        {
+          "user": "john_doe",
+          "comment": "Amazing view! ❤️"
+        },
+        {
+          "user": "sarah_21",
+          "comment": "I want to visit this place!"
+        }
+      ],
+      "timestamp": "2025-02-12T10:45:00Z"
+    },
+    {
+      "id": 3,
+      "user": {
+        "id": 103,
+        "username": "foodie_life",
+        "profile_pic": "src/assets/profile3.jpg"
+      },
+      "image": "src/assets/food_image.jpg",
+      "caption": "Good food, good mood! 🍕❤️ #FoodLover",
+      "likes": 567,
+      "comments": [
+        {
+          "user": "food_lover",
+          "comment": "Looks delicious! 😋"
+        },
+        {
+          "user": "alex_22",
+          "comment": "My favourite!"
+        }
+      ],
+      "timestamp": "2025-02-13T18:20:00Z"
+    }
+  ],
+   "profile": {
+        "id": 101,
+        "username": "aesthetic_wonder",
+        "profile_pic": "src/assets/profile1.jpg"
+   },
+   
+   "suggestion": [
+
+    {
+        "id": 101,
+        "username": "aesthetic_wonder",
+        "profile_pic": "src/assets/profile1.jpg"
+    },
+    
+  {
+       "id": 102,
+        "username": "travel_diary",
+        "profile_pic": "src/assets/profile2.jpg"
+   },
+   {
+        "id": 104,
+        "username": "food_life",
+        "profile_pic": "src/assets/profile3.jpg"
+   },
+  {
+        "id": 103,
+        "username": "foodie_",
+        "profile_pic": "src/assets/profile3.jpg"
+  },
+  {
+        "id": 105,
+        "username": "_wonder",
+        "profile_pic": "src/assets/profile1.jpg"
+  }
+
+   ],
+   
+   "story": [
+    {
+      "id": 1,
+      "user": {
+        "id": 101,
+        "username": "aesthetic_wonder",
+        "profile_pic": "src/assets/profile1.jpg"
+      },
+      "image": "/src/assets/s1.jpg"
+      
+    },
+    {
+      "id": 2,
+      "user": {
+        "id": 102,
+        "username": "travel_diary",
+        "profile_pic": "src/assets/profile2.jpg"
+      },
+      "image": "/src/assets/s2.jpg"
+    },
+    {
+      "id": 3,
+      "user": {
+        "id": 103,
+        "username": "foodie_life",
+        "profile_pic": "src/assets/profile3.jpg"
+      },
+      "image": "/src/assets/s3.jpg"
+    }
+  ]
+}
