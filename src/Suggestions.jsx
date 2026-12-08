@@ -6,12 +6,12 @@ function Suggestions() {
   const [suggestions, setSuggestions] = useState([]);
 
   useEffect(() => {
-    fetch("http://localhost:3000/profile")
+    fetch("https://instagram-clone-bhl6.onrender.com/profile")
       .then(data => data.json())
       .then(data => setProfile(data))
       .catch(err => console.log(err))
 
-    fetch("http://localhost:3000/suggestion")
+    fetch("https://instagram-clone-bhl6.onrender.com/suggestion")
       .then(data => data.json())
       .then(data => setSuggestions(data))
       .catch(err => console.log(err))
